@@ -62,7 +62,7 @@ jobs:
           retention-days: 14
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.SITE_DEPLOY_ENABLED == 'true'
     needs: verify
     runs-on: ubuntu-24.04
     timeout-minutes: 15
