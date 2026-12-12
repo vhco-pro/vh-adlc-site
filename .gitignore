@@ -1,0 +1,11 @@
+node_modules/
+
+dist/
+public/docs/
+public/docs-*.json
+test-results/
+playwright-report/
+.wrangler/
+*.tsbuildinfo
+
+.product-docs/
