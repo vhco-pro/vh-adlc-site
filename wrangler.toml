@@ -1,5 +1,5 @@
 # The vh-adlc site: the landing page at / and the documentation under /docs,
-# served as Workers Static Assets. The deploy workflow runs `wrangler deploy` here.
+# served as Workers Static Assets. The deploy workflow uploads and activates Worker versions here.
 name = "vh-adlc-docs"
 compatibility_date = "2026-12-11"
 workers_dev = false
