@@ -13,6 +13,8 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+:root { --docs-control-accent: #216abd; }
+
 /* Documentation tokens: VH Midnight in dark mode, a quiet light palette otherwise. */
 @theme {
   --color-background: #f6f8fc;
@@ -31,6 +33,7 @@
 }
 
 .dark {
+  --docs-control-accent: #3d90df;
   --color-background: #040b1a;
   --color-foreground: #eaf0ff;
   --color-muted: #0c1a36;
