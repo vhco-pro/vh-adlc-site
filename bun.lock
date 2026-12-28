@@ -12,7 +12,6 @@
         "react": "19.3.1",
         "react-dom": "19.3.1",
         "vhcopress": "https://github.com/vhco-pro/vhcopress/releases/download/v0.6.0/vhcopress-0.6.0.tgz",
-        "vhcopress": "https://github.com/vhco-pro/vhcopress/releases/download/v0.2.0/vhcopress-0.2.0.tgz",
       },
       "devDependencies": {
         "@playwright/test": "1.66.0",
